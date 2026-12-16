@@ -1,6 +1,7 @@
-# ¡Hola! Soy David González Gil 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=%C2%A1Hola!+Soy+David+Gonz%C3%A1lez+Gil+%F0%9F%91%8B;Estudiante+de+2%C2%BA+de+DAM+%F0%9F%92%BB" alt="Typing SVG" />
+</p>
 
-💻 **Estudiante de 2º de Desarrollo de Aplicaciones Multiplataforma (DAM)**  
 🚀 Apasionado por el desarrollo de software, la arquitectura backend y la creación de aplicaciones multiplataforma eficientes.
 
 ---
@@ -10,7 +11,7 @@
 - 🎓 Actualmente cursando el segundo año del Grado Superior de **DAM**.
 - 🌱 Enfocado en consolidar mis conocimientos en desarrollo móvil, escritorio y acceso a datos.
 - 💡 Siempre buscando aprender nuevas tecnologías y buenas prácticas de código limpio.
-- 📫 Puedes contactar conmigo a través de: **[dgonzalez582@gmail.com](mailto:Tu-Email@ejemplo.com)** .
+- 📫 Puedes contactar conmigo a través de: **[dgonzaled582@gmail.com](mailto:dgonzaled582@gmail.com)**.
 
 ---
 
