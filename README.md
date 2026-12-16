@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=%C2%A1Hola!+Soy+David+Gonz%C3%A1lez+Gil+%F0%9F%91%8B;Estudiante+de+2%C2%BA+de+DAM+%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=David%20Gonz%C3%A1lez%20Gil&fontSize=38&fontColor=fff&fontFamily=monospace&animation=fadeIn&fontAlignY=35&desc=Estudiante%20de%202%C2%BA%20de%20DAM&descAlignY=58&descSize=18" />
 </p>
 
-🚀 Apasionado por el desarrollo de software, la arquitectura backend y la creación de aplicaciones multiplataforma eficientes.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desarrollador+Multiplataforma+%F0%9F%93%B1;Apasionado+por+el+Backend+y+Bases+de+Datos+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
 
 ---
 
