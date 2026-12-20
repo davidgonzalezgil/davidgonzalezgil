@@ -8,7 +8,7 @@
 
 ---
 
-### 👨‍💻 Sobre mí
+### Sobre mí
 
 - 🎓 Actualmente cursando el segundo año del Grado Superior de **DAM**.
 - 🌱 Enfocado en consolidar mis conocimientos en desarrollo móvil, escritorio y acceso a datos.
