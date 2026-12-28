@@ -10,10 +10,10 @@
 
 ### Sobre mí
 
-- 🎓 Actualmente cursando el segundo año del Grado Superior de **DAM**.
-- 🌱 Enfocado en consolidar mis conocimientos en desarrollo móvil, escritorio y acceso a datos.
-- 💡 Siempre buscando aprender nuevas tecnologías y buenas prácticas de código limpio.
--  Puedes contactar conmigo a través de: **[dgonzaled582@gmail.com](mailto:dgonzaled582@gmail.com)**.
+- Actualmente cursando el segundo año del Grado Superior de **DAM**.
+- Enfocado en consolidar mis conocimientos en desarrollo móvil, escritorio y acceso a datos.
+- Siempre buscando aprender nuevas tecnologías y buenas prácticas de código limpio.
+- Puedes contactar conmigo a través de: **[dgonzaled582@gmail.com](mailto:dgonzaled582@gmail.com)**.
 
 ---
 
